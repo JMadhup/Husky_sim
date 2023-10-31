@@ -73,7 +73,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>/opt/ros/noetic/share/husky_gazebo/meshes/FinalWorld.dae</uri>
+              <uri>file://meshes/FinalWorld.dae</uri>
             </mesh>
           </geometry>
         </visual>

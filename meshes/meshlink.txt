@@ -1,1 +1,0 @@
-Download the file from "https://drive.google.com/file/d/1l8TiSWLWwyeBHjMJkc544cRnRHezvxTu/view?usp=sharing" and paste it in the meshes folder of your offline repo 
