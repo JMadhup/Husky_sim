@@ -7,7 +7,7 @@ from geometry_msgs.msg import Twist
 from nav_msgs.msg import Odometry
 from math import pi,sqrt,atan2
 
-WAYPOINTS=[[3,0],[3,3],[0,3],[0,0]]
+WAYPOINTS=[[5,0],[5,5],[0,5],[0,0]]
 
 class PID:
 
@@ -67,8 +67,6 @@ class Move():
         self.twist_pub=rospy.Publisher("/cmd_vel",Twist,queue_size=10)
         self.vel=Twist()
         self.rate=rospy.Rate(10)
-        #self.counter=0
-        #self.tratejtory=list()
 
         for point in WAYPOINTS:
             self.move_to_point(point[0],point[1])
@@ -83,7 +81,7 @@ class Move():
         direction_vector=direction_vector/sqrt(diff_x**2+diff_y**2)
         theta=atan2(diff_y,diff_x)
 
-        self.pid_theta.setPID(1,0,0)
+        self.pid_theta.setPID(8,0.06,0.18)
         self.pid_theta.setPoint(theta)
 
         while not rospy.is_shutdown():
@@ -100,8 +98,8 @@ class Move():
             self.rate.sleep()
 
         self.stop()
-        self.pid_theta.setPoint(theta)
-        self.pid_theta.setPID(1,0.01,0.2)
+        # self.pid_theta.setPoint(theta)
+        # self.pid_theta.setPID(1,0.02,0.2)
 
         while not rospy.is_shutdown():
 
@@ -113,9 +111,8 @@ class Move():
                 linear=linear/abs(linear)*0.2
             if abs(linear)<0.01 and abs(angular)<0.01:
                 break
-            
             self.vel.linear.x=linear
-            self.vel.angular.z=angular
+            self.vel.angular.z=0.0
             self.twist_pub.publish(self.vel)
             self.rate.sleep()
 
