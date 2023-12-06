@@ -5,9 +5,9 @@ import tf
 import numpy as np
 from geometry_msgs.msg import Twist
 from nav_msgs.msg import Odometry
-from math import pi,sqrt,atan2
+from math import pi,sqrt,atan2,degrees
 
-WAYPOINTS=[[5,0],[5,5],[0,5],[0,0]]
+WAYPOINTS=[[-6,0]]
 
 class PID:
 
@@ -80,8 +80,9 @@ class Move():
         direction_vector=np.array([diff_x,diff_y])
         direction_vector=direction_vector/sqrt(diff_x**2+diff_y**2)
         theta=atan2(diff_y,diff_x)
+        #print(theta)
 
-        self.pid_theta.setPID(8,0.06,0.18)
+        self.pid_theta.setPID(8,0.06,0.15)
         self.pid_theta.setPoint(theta)
 
         while not rospy.is_shutdown():
@@ -105,14 +106,22 @@ class Move():
 
             diff_x=x-self.x
             diff_y=y-self.y
+            yaw_actual=self.theta
+            if yaw_actual<0:
+                yaw_actual=-1*yaw_actual
             vector=np.array([diff_x,diff_y])
             linear=np.dot(vector,direction_vector)
             if abs(linear)>0.2:
                 linear=linear/abs(linear)*0.2
             if abs(linear)<0.01 and abs(angular)<0.01:
                 break
+            if abs(yaw_actual-theta)>0.005:
+                angular=-1*np.sign(yaw_actual-theta)*0.1
+                print(yaw_actual,theta,abs(yaw_actual-theta))
+            else:
+                angular=0.0
             self.vel.linear.x=linear
-            self.vel.angular.z=0.0
+            self.vel.angular.z=angular
             self.twist_pub.publish(self.vel)
             self.rate.sleep()
 
