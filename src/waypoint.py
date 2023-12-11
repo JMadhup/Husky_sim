@@ -5,7 +5,7 @@ import tf
 import numpy as np
 from geometry_msgs.msg import Twist
 from nav_msgs.msg import Odometry
-from math import pi,sqrt,atan2,degrees
+from math import pi,sqrt,atan2
 
 #straight and dubins
 # WAYPOINTS=[[6.0,0.0],[6.6816387600233345,-0.2683111311261791],[6.997494986604054,-0.9292627983322971],[6.778073196887921,-1.628173622722739],[6.0,-2.0]]
@@ -20,7 +20,7 @@ from math import pi,sqrt,atan2,degrees
 # WAYPOINTS=[[3,0],[3,3],[0,3],[0,0]]
 
 #NRCG world
-WAYPOINTS=[[3.2,6],[3.2,-6],[0,-6],[0,6],[-3.2,6],[-3.2,-6]]
+WAYPOINTS=[[3.2,-6],[0,-6],[0,6],[-3.2,6],[-3.2,-6]]
 
 #test
 # WAYPOINTS=[[6,0],[2,0]]
@@ -84,14 +84,19 @@ class Move():
         self.theta=0.0
         self.pid_theta=PID(0,0,0)
 
-        self.odom_sub=rospy.Subscriber("/odom",Odometry,self.odom_cb)
+        #for turtlebot3
+        # self.odom_sub=rospy.Subscriber("/odom",Odometry,self.odom_cb)
+        # self.twist_pub=rospy.Publisher("/cmd_vel",Twist,queue_size=10)
+        
+        #for warthog
+        self.odom_sub=rospy.Subscriber("/odometry/filtered",Odometry,self.odom_cb)
         self.twist_pub=rospy.Publisher("/cmd_vel",Twist,queue_size=10)
+
         self.vel=Twist()
         self.rate=rospy.Rate(10)
 
         for point in WAYPOINTS:
             self.move_to_point(point[0],point[1])
-            # rospy.sleep(0.1)
         self.stop()
 
     def move_to_point(self,x,y):
@@ -101,7 +106,6 @@ class Move():
         direction_vector=np.array([diff_x,diff_y])
         direction_vector=direction_vector/sqrt(diff_x**2+diff_y**2)
         theta=atan2(diff_y,diff_x)
-        # theta=(degrees(theta)+360)%360
 
         if theta>-pi and theta<-3.13:
             theta=theta+2*pi
@@ -142,9 +146,6 @@ class Move():
             if yaw_actual>-pi and yaw_actual<-2.95:
                 yaw_actual=yaw_actual+2*pi
                 print("yaw corrected")
-            # if diff_x<0:
-            #     yaw_actual=yaw_actual+2*pi
-            #     print("yaw corrected")
 
             if abs(yaw_actual-theta)>0.005:
                 angular=-1*np.sign(yaw_actual-theta)*0.1
@@ -170,7 +171,6 @@ class Move():
 
         quat=[msg.pose.pose.orientation.x,msg.pose.pose.orientation.y,msg.pose.pose.orientation.z,msg.pose.pose.orientation.w]
         (roll,pitch,yaw)=tf.transformations.euler_from_quaternion(quat)
-        # self.theta=(degrees(yaw)+360)%360
         self.theta=yaw
         self.x=msg.pose.pose.position.x
         self.y=msg.pose.pose.position.y
