@@ -6,6 +6,7 @@ import numpy as np
 from geometry_msgs.msg import Twist
 from nav_msgs.msg import Odometry
 from math import pi,sqrt,atan2
+from std_msgs.msg import Bool
 
 #straight and dubins
 # WAYPOINTS=[[6.0,0.0],[6.6816387600233345,-0.2683111311261791],[6.997494986604054,-0.9292627983322971],[6.778073196887921,-1.628173622722739],[6.0,-2.0]]
@@ -20,10 +21,10 @@ from math import pi,sqrt,atan2
 # WAYPOINTS=[[3,0],[3,3],[0,3],[0,0]]
 
 #NRCG world
-WAYPOINTS=[[3.2,-6],[0,-6],[0,6],[-3.2,6],[-3.2,-6]]
+# WAYPOINTS=[[3.2,-6],[0,-6],[0,6],[-3.2,6],[-3.2,-6]]
 
 #test
-# WAYPOINTS=[[6,0],[2,0]]
+WAYPOINTS=[[6,0],[2,0]]
 
 class PID:
 
@@ -91,6 +92,7 @@ class Move():
         #for warthog
         self.odom_sub=rospy.Subscriber("/odometry/filtered",Odometry,self.odom_cb)
         self.twist_pub=rospy.Publisher("/cmd_vel",Twist,queue_size=10)
+        rospy.Subscriber("/flag",Bool,self.flag_cb)
 
         self.vel=Twist()
         self.rate=rospy.Rate(10)
@@ -131,6 +133,10 @@ class Move():
 
         while not rospy.is_shutdown():
 
+            if self.flag==True:
+                self.stop()
+                break
+            
             diff_x=x-self.x
             diff_y=y-self.y
             yaw_actual=self.theta
@@ -174,6 +180,10 @@ class Move():
         self.theta=yaw
         self.x=msg.pose.pose.position.x
         self.y=msg.pose.pose.position.y
+
+    def flag_cb(self,msg):
+
+        self.flag=msg.data
         
 
 if __name__=="__main__":
