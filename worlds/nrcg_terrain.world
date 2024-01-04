@@ -5,6 +5,10 @@
     </include>
 
     <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
       <name>nrcg_terrain</name>
       <uri>/home/madhup/catkin_ws/src/nrcg/models/nrcg_terrain</uri>
       <pose>0 0 0 0 0 0</pose>
