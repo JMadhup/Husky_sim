@@ -15,12 +15,20 @@ class Follow:
         rospy.Subscriber("/camera/depth/image_raw",Image, self.depth_cb)
         self.twist_pub=rospy.Publisher("/cmd_vel",Twist,queue_size=10)
         self.twist_msg=Twist()
-        self.rate=rospy.Rate(5)
+        self.rate=rospy.Rate(100)
         self.Derivator=0
         self.Integrator=0
         self.Integrator_max=10
         self.Integrator_min=-10
+        self.window_size=5
 
+    def low_pass_filter(self,data,window_size):
+
+        if len(data)<window_size:
+            return data
+        
+        kernel=np.ones(window_size)/window_size
+        return np.apply_along_axis(lambda x: np.convolve(x,kernel,mode='valid'),axis=0,arr=data)
         
     def vertical_bands(self,arr,nrows,ncols):
 
@@ -66,8 +74,8 @@ class Follow:
         depth_image = bridge.imgmsg_to_cv2(img)
         depth_image = np.nan_to_num(depth_image)
         depth_array = np.array(depth_image, dtype=np.float32) #424*240
-        matrix_slice = self.vertical_bands(depth_array, 240, column_size)
-        print(len(matrix_slice))
+        depth_array_smoothed=self.low_pass_filter(depth_array,self.window_size)
+        matrix_slice = self.vertical_bands(depth_array_smoothed, 240-self.window_size+1, column_size)
 
         for i in range(len(matrix_slice)):
             mat_sum = sum(map(sum,matrix_slice[i])) / 10000   #adding all the elements of the sliced arrays
@@ -79,7 +87,8 @@ class Follow:
         max_value_index = list(mat_array).index(max_value)
         upper_middle_index = (len(mat_array) / 2)
         angle_error = (upper_middle_index) - (max_value_index)
-        self.ang_vel = self.PID(angle_error,8,0.06,0.15)
+        self.ang_vel = self.PID(angle_error,10,0.06,0.15)
+        
         if abs(self.ang_vel)>0.2:
             self.ang_vel=self.ang_vel/abs(self.ang_vel)*0.2
 
@@ -96,7 +105,6 @@ class Follow:
             self.twist_msg.linear.x = V_cmd            #uncomment this when you use a ROS compatibale system as a slave node
             self.twist_msg.angular.z = omg_cmd         #uncomment this when you use a ROS compatibale system as a slave node
                 
-            #+ = acw
             self.twist_pub.publish(self.twist_msg)                   #uncomment this when you use a ROS compatibale system as a slave node
             self.rate.sleep()
 
