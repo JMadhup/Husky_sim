@@ -6,6 +6,7 @@ from sensor_msgs.msg import Image
 import numpy as np
 from geometry_msgs.msg import Twist
 from math import pi
+import cv2 
 
 class Follow:
 
@@ -15,6 +16,7 @@ class Follow:
         rospy.Subscriber("/camera/depth/image_raw",Image, self.depth_cb)
         self.twist_pub=rospy.Publisher("/cmd_vel",Twist,queue_size=10)
         self.twist_msg=Twist()
+        self.req_height=120
         self.rate=rospy.Rate(100)
         self.Derivator=0
         self.Integrator=0
@@ -70,12 +72,14 @@ class Follow:
 
         column_size = 8
         mat_list = []
-        bridge = CvBridge()
-        depth_image = bridge.imgmsg_to_cv2(img)
+        depth_image = self.bridge.imgmsg_to_cv2(img)
+        depth_image = depth_image[:self.req_height,:]
+        cv2.imshow('Img',depth_image)
+        cv2.waitKey(1)
         depth_image = np.nan_to_num(depth_image)
         depth_array = np.array(depth_image, dtype=np.float32) #424*240
         depth_array_smoothed=self.low_pass_filter(depth_array,self.window_size)
-        matrix_slice = self.vertical_bands(depth_array_smoothed, 240-self.window_size+1, column_size)
+        matrix_slice = self.vertical_bands(depth_array_smoothed, self.req_height-self.window_size+1, column_size)
 
         for i in range(len(matrix_slice)):
             mat_sum = sum(map(sum,matrix_slice[i])) / 10000   #adding all the elements of the sliced arrays
@@ -87,8 +91,8 @@ class Follow:
         max_value_index = list(mat_array).index(max_value)
         upper_middle_index = (len(mat_array) / 2)
         angle_error = (upper_middle_index) - (max_value_index)
-        self.ang_vel = self.PID(angle_error,10,0.06,0.15)
-        
+        self.ang_vel = self.PID(angle_error,8,0.2,0.16)
+
         if abs(self.ang_vel)>0.2:
             self.ang_vel=self.ang_vel/abs(self.ang_vel)*0.2
 
