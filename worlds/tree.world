@@ -94,7 +94,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -115,7 +115,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -133,7 +133,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -154,7 +154,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -172,7 +172,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -193,7 +193,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -211,7 +211,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -232,7 +232,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -250,7 +250,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -271,7 +271,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -289,7 +289,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -310,7 +310,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -328,7 +328,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -349,7 +349,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -367,7 +367,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -388,7 +388,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -406,7 +406,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -427,7 +427,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -445,7 +445,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -466,7 +466,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -484,7 +484,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -505,7 +505,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -523,7 +523,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -544,7 +544,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -562,7 +562,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -583,7 +583,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -601,7 +601,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -622,7 +622,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -640,7 +640,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -661,7 +661,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -679,7 +679,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -700,7 +700,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -718,7 +718,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -739,7 +739,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -757,7 +757,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -778,7 +778,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -796,7 +796,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -817,7 +817,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -835,7 +835,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -856,7 +856,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -874,7 +874,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -895,7 +895,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -913,7 +913,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -934,7 +934,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -952,7 +952,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -973,7 +973,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -991,7 +991,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1012,7 +1012,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1030,7 +1030,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1051,7 +1051,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1069,7 +1069,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1090,7 +1090,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1108,7 +1108,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1129,7 +1129,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1147,7 +1147,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1168,7 +1168,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1186,7 +1186,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1207,7 +1207,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1225,7 +1225,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1246,7 +1246,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1264,7 +1264,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1285,7 +1285,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1303,7 +1303,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1324,7 +1324,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1342,7 +1342,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1363,7 +1363,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1381,7 +1381,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1402,7 +1402,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1420,7 +1420,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1441,7 +1441,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1459,7 +1459,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1480,7 +1480,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1498,7 +1498,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1519,7 +1519,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1537,7 +1537,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1558,7 +1558,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1576,7 +1576,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1597,7 +1597,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1615,7 +1615,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1636,7 +1636,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1654,7 +1654,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1675,7 +1675,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1693,7 +1693,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1714,7 +1714,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1732,7 +1732,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1753,7 +1753,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1771,7 +1771,7 @@
         <collision name='collision'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
@@ -1792,7 +1792,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <scale>2 1 2</scale>
+              <scale>2 0.5 2</scale>
               <uri>model://tree_9/meshes/tree_9.obj</uri>
             </mesh>
           </geometry>
