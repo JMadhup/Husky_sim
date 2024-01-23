@@ -109,7 +109,7 @@ def pixel2depth():
     while not rospy.is_shutdown():
         
         V_cmd = 0.15
-        omg_cmd = np.clip(ang_vel,-0.95,0.95) *0.9
+        omg_cmd = np.clip(ang_vel,-0.95,0.95) *0.95
         vel.linear.x = V_cmd            #uncomment this when you use a ROS compatibale system as a slave node
         vel.angular.z = omg_cmd         #uncomment this when you use a ROS compatibale system as a slave node
             
