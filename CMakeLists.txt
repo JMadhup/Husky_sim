@@ -9,8 +9,8 @@ project(nrcg)
 ## is used, also find other catkin packages
 find_package(catkin REQUIRED COMPONENTS
   geometry_msgs
-  husky_description
-  husky_gazebo
+  #husky_description
+  #husky_gazebo
   nav_msgs
   std_msgs
 )
