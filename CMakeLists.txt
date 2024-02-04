@@ -54,6 +54,7 @@ find_package(catkin REQUIRED COMPONENTS
 #   Message1.msg
 #   Message2.msg
     Line.msg
+    Tupla.msg
  )
 
 ## Generate services in the 'srv' folder
