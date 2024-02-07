@@ -77,7 +77,5 @@ if __name__=="__main__":
                 else:
                     c.move(0,0)
 
-            # rospy.spin()
-
         except rospy.ROSInterruptException:
             print("Mission aborted")

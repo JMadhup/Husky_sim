@@ -11,6 +11,7 @@ import numpy as np
 import cv2
 import threading
 from time import sleep
+
 class Only(threading.Thread):
 
     def __init__(self) -> None:
@@ -101,7 +102,6 @@ if __name__=="__main__":
 
         if(area[index_max_rect]>area_threshold):
             xx,yy,ww,hh=cv2.boundingRect(cnt2)
-            print(xx,yy,ww,hh)
             cv2.rectangle(img_view,(xx,yy),(xx+ww,yy+hh),(0,255,0),2)
             o.com(0,int(xx+(ww/2)-((o.w_depth/2)-1)))
 
