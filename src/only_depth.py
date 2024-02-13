@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 
-from sensor_msgs.msg import LaserScan,Imu,Image
+from sensor_msgs.msg import Image
 from geometry_msgs.msg import Twist
-from nav_msgs.msg import Odometry
 from cv_bridge import CvBridge
 from nrcg.msg import Tupla
 from tf.transformations import euler_from_quaternion
@@ -11,6 +10,7 @@ import numpy as np
 import cv2
 import threading
 from time import sleep
+import sys
 
 class Only(threading.Thread):
 
@@ -18,7 +18,7 @@ class Only(threading.Thread):
 
         self.w_depth=320
         self.h_depth=240
-        
+        np.set_printoptions(threshold=sys.maxsize)
         threading.Thread.__init__(self)
         self.image=np.zeros((480,640),np.uint8)
         self.ang_vel=0
@@ -26,7 +26,7 @@ class Only(threading.Thread):
         self.pub_tupla=rospy.Publisher("/control_value",Tupla,queue_size=10)
         self.vel=Twist()
         self.tupla=Tupla()
-        rospy.Subscriber("/camera/depth/image_raw",Image,self.camera_cb)
+        rospy.Subscriber("/camera/depth/image_rect_raw",Image,self.camera_cb)
         self.bridge=CvBridge()
 
     def move(self,linear_x,angular_theta):
@@ -44,11 +44,11 @@ class Only(threading.Thread):
     def camera_cb(self,msg):
 
         self.image=cv2.resize(self.bridge.imgmsg_to_cv2(msg,"passthrough"),(self.w_depth,self.h_depth))
-        self.image=self.image*0.001
+        # self.image=self.image*0.001
 
 def find_window(frame):
 
-    threshold=0.25
+    threshold=0.06
     r,col=frame.shape
 
     frame=np.where(frame>threshold,1.0,0)
@@ -86,7 +86,8 @@ if __name__=="__main__":
             cv2.rectangle(img_view,(xx,yy),(xx+ww,yy+hh),(0,255,0),2)
             o.com(0,int(xx+(ww/2)-((o.w_depth/2)-1)))
 
-        cv2.imshow("depth view",img_view)
+        cv2.imshow("depth view",image)
+        cv2.imshow("bounded_image",img_view)
 
         k=cv2.waitKey(1) & 0xFF
         if k==27:
