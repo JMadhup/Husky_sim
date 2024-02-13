@@ -12,8 +12,8 @@ class Control(threading.Thread):
         self.w_depth=320
         self.h_depth=240
 
-        self.max_ang_vel=0.5
-        self.max_linear_vel=0.2
+        self.max_ang_vel=0.6
+        self.max_linear_vel=0.125
 
         self.f=0
         self.dc=0

@@ -22,13 +22,10 @@ class Only(threading.Thread):
         threading.Thread.__init__(self)
         self.image=np.zeros((480,640),np.uint8)
         self.ang_vel=0
-        self.pub_vel=rospy.Publisher("/cmd_vel",Twist,queue_size=10)
+        self.pub_vel=rospy.Publisher("/cmd_vel",Twist,queue_size=1)
         self.pub_tupla=rospy.Publisher("/control_value",Tupla,queue_size=10)
         self.vel=Twist()
         self.tupla=Tupla()
-        rospy.Subscriber("/scan",LaserScan,self.laser_cb)
-        rospy.Subscriber("/odom",Odometry,self.odom_cb)
-        rospy.Subscriber("/imu",Imu,self.imu_cb)
         rospy.Subscriber("/camera/depth/image_raw",Image,self.camera_cb)
         self.bridge=CvBridge()
 
@@ -44,26 +41,10 @@ class Only(threading.Thread):
         self.tupla.control=controller_data
         self.pub_tupla.publish(self.tupla)
 
-    def laser_cb(self,msg):
-
-        self.ranges=msg.ranges
-
-    def odom_cb(self,msg):
-
-        position=msg.pose.pose.position
-        orientation=msg.pose.pose.orientation
-        coordinates=[position.x,position.y,position.z]
-        euler=list(euler_from_quaternion((orientation.x,orientation.y,orientation.z,orientation.z)))
-        self.pose=[coordinates,euler]
-
-    def imu_cb(self,msg):
-
-        self.angular_velocity=np.asarray([msg.angular_velocity.x,msg.angular_velocity.y,msg.angular_velocity.z])
-        self.linear_acceleration=np.asarray([msg.linear_acceleration.x,msg.linear_acceleration.y,msg.linear_acceleration.z])
-
     def camera_cb(self,msg):
 
         self.image=cv2.resize(self.bridge.imgmsg_to_cv2(msg,"passthrough"),(self.w_depth,self.h_depth))
+        self.image=self.image*0.001
 
 def find_window(frame):
 
