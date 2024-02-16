@@ -4,7 +4,6 @@ from sensor_msgs.msg import Image
 from geometry_msgs.msg import Twist
 from cv_bridge import CvBridge
 from nrcg.msg import Tupla
-from tf.transformations import euler_from_quaternion
 import rospy
 import numpy as np
 import cv2
@@ -44,6 +43,7 @@ class Only(threading.Thread):
     def camera_cb(self,msg):
 
         self.image=cv2.resize(self.bridge.imgmsg_to_cv2(msg,"passthrough"),(self.w_depth,self.h_depth))
+        # print(self.image)
         # self.image=self.image*0.001
 
 def find_window(frame):
@@ -85,6 +85,7 @@ if __name__=="__main__":
             xx,yy,ww,hh=cv2.boundingRect(cnt2)
             cv2.rectangle(img_view,(xx,yy),(xx+ww,yy+hh),(0,255,0),2)
             o.com(0,int(xx+(ww/2)-((o.w_depth/2)-1)))
+            print(int(xx+(ww/2)-((o.w_depth/2)-1)))
 
         cv2.imshow("depth view",image)
         cv2.imshow("bounded_image",img_view)
