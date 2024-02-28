@@ -1,0 +1,9 @@
+obstacle_range: 3.0
+raytrace_range: 3.5
+footprint: [[-0.1405, 0.153], [0.1405, 0.153], [0.1405,-0.153], [-0.1405, -0.153]]
+#robot_radius: ir_of_robot
+inflation_radius: 0.55
+
+observation_sources: point_cloud_sensor
+
+point_cloud_sensor: {sensor_frame: camera_frame, data_type: PointCloud, topic: /camera/depth/points, marking: true, clearing: true}
